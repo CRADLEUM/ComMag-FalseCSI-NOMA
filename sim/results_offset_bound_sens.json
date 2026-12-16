@@ -1,0 +1,134 @@
+[
+ {
+  "bound_db": 30.0,
+  "policy": "ftpa",
+  "bias_db": -12.0,
+  "sched": "repair",
+  "attacker_gain_pct": 11.215648567375125,
+  "attacker_gain_se_pct": 2.0292954415845332,
+  "gain_positive_frac": 0.63,
+  "worst_hit_loss_pct": 3.854053964616127,
+  "attacker_offset_db": 10.778444444444187
+ },
+ {
+  "bound_db": 30.0,
+  "policy": "ftpa",
+  "bias_db": -12.0,
+  "sched": "static",
+  "attacker_gain_pct": 16.448389563016008,
+  "attacker_gain_se_pct": 2.4617446075344938,
+  "gain_positive_frac": 0.74,
+  "worst_hit_loss_pct": 17.61999441841356,
+  "attacker_offset_db": 10.723611111110852
+ },
+ {
+  "bound_db": 30.0,
+  "policy": "ftpa",
+  "bias_db": -12.0,
+  "sched": "pf",
+  "attacker_gain_pct": 2.2862651503941263,
+  "attacker_gain_se_pct": 0.6942138818945868,
+  "gain_positive_frac": 0.62,
+  "worst_hit_loss_pct": 1.7429606840935357,
+  "attacker_offset_db": 10.444847499999925
+ },
+ {
+  "bound_db": 30.0,
+  "policy": "fixed",
+  "bias_db": 6.0,
+  "sched": "repair",
+  "attacker_gain_pct": 17.46070021765901,
+  "attacker_gain_se_pct": 1.0480159809295877,
+  "gain_positive_frac": 1.0,
+  "worst_hit_loss_pct": 2.474530272326692,
+  "attacker_offset_db": -7.380994444444709
+ },
+ {
+  "bound_db": 30.0,
+  "policy": "fixed",
+  "bias_db": 6.0,
+  "sched": "static",
+  "attacker_gain_pct": 21.17653615341964,
+  "attacker_gain_se_pct": 1.719480577452007,
+  "gain_positive_frac": 1.0,
+  "worst_hit_loss_pct": 8.252225984795894,
+  "attacker_offset_db": -7.380994444444709
+ },
+ {
+  "bound_db": 30.0,
+  "policy": "fixed",
+  "bias_db": 6.0,
+  "sched": "pf",
+  "attacker_gain_pct": 6.095413286514656,
+  "attacker_gain_se_pct": 0.515656142395354,
+  "gain_positive_frac": 0.91,
+  "worst_hit_loss_pct": 1.2995910462942342,
+  "attacker_offset_db": -7.546858888888981
+ },
+ {
+  "bound_db": 12.0,
+  "policy": "ftpa",
+  "bias_db": -12.0,
+  "sched": "repair",
+  "attacker_gain_pct": 11.24309974976042,
+  "attacker_gain_se_pct": 2.0249862036825093,
+  "gain_positive_frac": 0.63,
+  "worst_hit_loss_pct": 3.854053964616127,
+  "attacker_offset_db": 10.775904509777595
+ },
+ {
+  "bound_db": 12.0,
+  "policy": "ftpa",
+  "bias_db": -12.0,
+  "sched": "static",
+  "attacker_gain_pct": 16.481795942566247,
+  "attacker_gain_se_pct": 2.4544431453285687,
+  "gain_positive_frac": 0.74,
+  "worst_hit_loss_pct": 17.61999441841356,
+  "attacker_offset_db": 10.720541079999782
+ },
+ {
+  "bound_db": 12.0,
+  "policy": "ftpa",
+  "bias_db": -12.0,
+  "sched": "pf",
+  "attacker_gain_pct": 2.2813980613915876,
+  "attacker_gain_se_pct": 0.6949161456999494,
+  "gain_positive_frac": 0.62,
+  "worst_hit_loss_pct": 1.7398416825254934,
+  "attacker_offset_db": 10.44299250488883
+ },
+ {
+  "bound_db": 12.0,
+  "policy": "fixed",
+  "bias_db": 6.0,
+  "sched": "repair",
+  "attacker_gain_pct": 17.46070021765901,
+  "attacker_gain_se_pct": 1.0480159809295877,
+  "gain_positive_frac": 1.0,
+  "worst_hit_loss_pct": 2.474530272326692,
+  "attacker_offset_db": -7.380994444444709
+ },
+ {
+  "bound_db": 12.0,
+  "policy": "fixed",
+  "bias_db": 6.0,
+  "sched": "static",
+  "attacker_gain_pct": 21.17653615341964,
+  "attacker_gain_se_pct": 1.719480577452007,
+  "gain_positive_frac": 1.0,
+  "worst_hit_loss_pct": 8.252225984795894,
+  "attacker_offset_db": -7.380994444444709
+ },
+ {
+  "bound_db": 12.0,
+  "policy": "fixed",
+  "bias_db": 6.0,
+  "sched": "pf",
+  "attacker_gain_pct": 6.095413286514656,
+  "attacker_gain_se_pct": 0.515656142395354,
+  "gain_positive_frac": 0.91,
+  "worst_hit_loss_pct": 1.2995910462942342,
+  "attacker_offset_db": -7.546858888888981
+ }
+]

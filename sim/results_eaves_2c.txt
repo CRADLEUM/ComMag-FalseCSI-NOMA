@@ -1,0 +1,10 @@
+# results_eaves_2c.txt -- generated 2026-12-13 by: python3 eaves_2c.py  (seed 20261204, d=4000 pairs, 500+2000 slots)
+# attacker_holds_SIC_pct: share of active slots in which the attacker holds the SIC role
+# attacker_decodes_partner_pct: share of those slots in which its SIC stage 1 (decoding the partner's stream) succeeds
+# victim_fail_pct_active: partner's decoding failures over active slots; *_change_pct: throughput vs. truthful twin
+policy=fixed mode=ideal attacker_holds_SIC_pct=100.00 attacker_decodes_partner_pct=0.00 attacker_own_ok_pct=0.00 victim_fail_pct_active=0.00 victim_change_pct=-59.47 attacker_change_pct=-91.78
+policy=fixed mode=la attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=1.36 attacker_own_ok_pct=0.00 victim_fail_pct_active=9.99 victim_change_pct=-59.07 attacker_change_pct=-92.43
+policy=fixed mode=olla attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=89.61 attacker_own_ok_pct=89.61 victim_fail_pct_active=0.14 victim_change_pct=-61.36 attacker_change_pct=17.60
+policy=ftpa mode=ideal attacker_holds_SIC_pct=100.00 attacker_decodes_partner_pct=0.00 attacker_own_ok_pct=0.00 victim_fail_pct_active=0.00 victim_change_pct=-64.78 attacker_change_pct=-93.59
+policy=ftpa mode=la attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=1.36 attacker_own_ok_pct=0.00 victim_fail_pct_active=9.99 victim_change_pct=-63.72 attacker_change_pct=-94.32
+policy=ftpa mode=olla attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=89.61 attacker_own_ok_pct=89.61 victim_fail_pct_active=0.14 victim_change_pct=-65.66 attacker_change_pct=0.86

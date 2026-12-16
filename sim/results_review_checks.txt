@@ -1,0 +1,72 @@
+Python 3.14.4 NumPy 2.3.5 seeds 20261007, 20261204
+Rates and changes printed in percent unless specified.
+Pair draws kept 192856 / 200000
+Case 1A victim throughput change, fixed / FTPA / QoS [0.0, -34.683, -3.282] QoS outage with fixed targets 0.16385
+Case 1B victim throughput change, fixed / FTPA / QoS [0.0, -60.598, -15.273] QoS outage with fixed targets 0.34171
+Case 1C victim throughput change, fixed / FTPA / QoS [112.163, 71.911, -20.004] QoS outage with fixed targets 0.34171
+Case 2A victim throughput change, fixed / FTPA / QoS [0.0, 32.018, 0.787] QoS outage with fixed targets 0.00156
+Case 2B victim throughput change, fixed / FTPA / QoS [0.0, 62.151, 0.854] QoS outage with fixed targets 0.00156
+Case 2C victim throughput change, fixed / FTPA / QoS [-60.32, -65.707, 1.096] QoS outage with fixed targets 0.00052
+Truthful sum bit/s/Hz, fixed / FTPA / QoS / OMA [6.9746, 6.7296, 6.9642, 10.0002]
+Residual 0.0 truthful sum bit/s/Hz 12.18956 1A then 1B [reporter, partner] [[-14.75913, -34.6834], [-30.53001, -60.59793]]
+Residual 0.001 truthful sum bit/s/Hz 9.55643 1A then 1B [reporter, partner] [[5.6489, -34.6834], [-6.68677, -60.59793]]
+Residual 0.01 truthful sum bit/s/Hz 6.72963 1A then 1B [reporter, partner] [[27.42187, -34.6834], [34.64662, -60.59793]]
+16 static {} as archived
+  Per-drop maximum loss, mean/p90/max [ 9.97764 18.53795 27.1688 ]
+  User-drop losses >=5%, all / never directly paired 128 78
+  Mean reporter gain 8.30036
+  Mean loss of the directly paired user 5.18403
+16 static {} truthful warm-up
+  Per-drop maximum loss, mean/p90/max [ 5.55922 16.25484 18.28842]
+  User-drop losses >=5%, all / never directly paired 44 0
+  Mean reporter gain -1.89987
+  Mean loss of the directly paired user -0.25483
+64 static {'corr': 0.999} as archived
+  Per-drop maximum loss, mean/p90/max [30.17899 40.8732  49.81031]
+  User-drop losses >=5%, all / never directly paired 1053 998
+  Mean reporter gain 7.39824
+  Mean loss of the directly paired user 2.24555
+64 static {'corr': 0.999} truthful warm-up
+  Per-drop maximum loss, mean/p90/max [ 7.72297 21.95774 27.51211]
+  User-drop losses >=5%, all / never directly paired 43 0
+  Mean reporter gain -1.89816
+  Mean loss of the directly paired user -3.34796
+16 repair {} as archived
+  Per-drop maximum loss, mean/p90/max [1.91021 2.49105 2.99124]
+  User-drop losses >=5%, all / never directly paired 0 0
+  Mean reporter gain 0.34547
+64 static {'n_att': 8} as archived
+  Per-drop maximum loss, mean/p90/max [20.16724 26.85633 32.93137]
+  User-drop losses >=5%, all / never directly paired 1132 673
+  Mean reporter gain 7.18216
+64 repair {'n_att': 8} as archived
+  Per-drop maximum loss, mean/p90/max [3.95622 4.47196 4.71212]
+  User-drop losses >=5%, all / never directly paired 0 0
+  Mean reporter gain -1.11936
+16 repair {'target': 'oracle'} as archived
+  Per-drop maximum loss, mean/p90/max [ 3.81324 10.49705 33.75566]
+  User-drop losses >=5%, all / never directly paired 27 7
+  Mean reporter gain -49.3542
+  Chosen user mean / median / p90 loss [ 1.59695  0.868   10.49705]
+  Chosen user >=5%, >=10%, drops 20 12 100
+Maximum absolute change for users outside final pair (%) 0.0
+16 common static pairs with original controller exposure direct partner loss / mean maximum loss / reporter gain / percent layouts >=5% [-0.25483  5.55922 -2.10334 44.     ]
+Maximum absolute change for users outside final pair (%) 0.088207
+64 common static pairs with original controller exposure direct partner loss / mean maximum loss / reporter gain / percent layouts >=5% [-3.34796  7.72297 -2.20181 43.     ]
+ftpa -12.0 oma mean / SE / pooled gain [0.01456 0.01867 0.01084] positive drops 56
+ftpa -12.0 noma mean / SE / pooled gain [11.21565  2.0293   8.72679] positive drops 63
+ftpa -12.0 noma_corr mean / SE / pooled gain [0.03339 0.04987 0.03795] positive drops 50
+fixed 6.0 oma mean / SE / pooled gain [0.01708 0.01636 0.01139] positive drops 56
+fixed 6.0 noma mean / SE / pooled gain [17.4607   1.04802 14.77084] positive drops 100
+fixed 6.0 noma_corr mean / SE / pooled gain [0.01341 0.02536 0.0081 ] positive drops 49
+Archived model, two-user 2C calculation
+policy=fixed mode=ideal attacker_holds_SIC_pct=100.00 attacker_decodes_partner_pct=0.00 attacker_own_ok_pct=0.00 victim_fail_pct_active=0.00 victim_change_pct=-59.47 attacker_change_pct=-91.78
+policy=fixed mode=la attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=1.36 attacker_own_ok_pct=0.00 victim_fail_pct_active=9.99 victim_change_pct=-59.07 attacker_change_pct=-92.43
+policy=fixed mode=olla attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=89.61 attacker_own_ok_pct=89.61 victim_fail_pct_active=0.14 victim_change_pct=-61.36 attacker_change_pct=17.60
+policy=ftpa mode=ideal attacker_holds_SIC_pct=100.00 attacker_decodes_partner_pct=0.00 attacker_own_ok_pct=0.00 victim_fail_pct_active=0.00 victim_change_pct=-64.78 attacker_change_pct=-93.59
+policy=ftpa mode=la attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=1.36 attacker_own_ok_pct=0.00 victim_fail_pct_active=9.99 victim_change_pct=-63.72 attacker_change_pct=-94.32
+policy=ftpa mode=olla attacker_holds_SIC_pct=99.86 attacker_decodes_partner_pct=89.61 attacker_own_ok_pct=89.61 victim_fail_pct_active=0.14 victim_change_pct=-65.66 attacker_change_pct=0.86
+Offset limit +/- 12.0 {"policy": "fixed", "mode": "olla", "attacker_holds_SIC_pct": 99.86439814881435, "attacker_decodes_partner_pct": 19.807059287196303, "attacker_own_ok_pct": 19.80704630574511, "victim_fail_pct_active": 0.1356018511856541, "victim_change_pct": -55.29251710008709, "attacker_change_pct": -49.80211196372576}
+Offset limit +/- 12.0 {"policy": "ftpa", "mode": "olla", "attacker_holds_SIC_pct": 99.86439814881435, "attacker_decodes_partner_pct": 19.807059287196303, "attacker_own_ok_pct": 19.80704630574511, "victim_fail_pct_active": 0.1356018511856541, "victim_change_pct": -61.1424798052177, "attacker_change_pct": -58.92706097993279}
+Offset limit +/- 6.0 {"policy": "fixed", "mode": "olla", "attacker_holds_SIC_pct": 99.86439814881435, "attacker_decodes_partner_pct": 3.431179290846688, "attacker_own_ok_pct": 3.431179290846688, "victim_fail_pct_active": 0.1356018511856541, "victim_change_pct": -55.31667939668428, "attacker_change_pct": -84.24475462859718}
+Offset limit +/- 6.0 {"policy": "ftpa", "mode": "olla", "attacker_holds_SIC_pct": 99.86439814881435, "attacker_decodes_partner_pct": 3.431179290846688, "attacker_own_ok_pct": 3.431179290846688, "victim_fail_pct_active": 0.1356018511856541, "victim_change_pct": -61.352914526258886, "attacker_change_pct": -87.57205882070275}

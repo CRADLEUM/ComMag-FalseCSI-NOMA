@@ -1,0 +1,4651 @@
+{
+ "meta": {
+  "seed": 20261007,
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "eps": 0.01,
+  "mu": 0.6,
+  "ftpa_clip": [
+   0.55,
+   0.95
+  ],
+  "alpha_fixed": 0.25,
+  "gap_b_db": 0.5,
+  "gap_c_db": 3.0,
+  "distances_m": [
+   30.0,
+   90.0
+  ],
+  "eta": 3.0
+ },
+ "validation": [
+  "truthful fixed-target outages match STP-CPS results_stpcps.json",
+  "adaptive rates from truthful reports: no decoding failure"
+ ],
+ "points": {
+  "low": {
+   "point": "low",
+   "rates": [
+    2.5,
+    0.5
+   ],
+   "snr_db": 25.0,
+   "oma_near_fraction": 0.515,
+   "n_samples": 200000,
+   "valid_fraction": 0.96428,
+   "results": {
+    "adaptive|fixed|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.0360074588354795,
+      1.9385523237079836
+     ],
+     "throughput": [
+      5.0360074588354795,
+      1.9385523237079836
+     ],
+     "sum_throughput": 6.974559782543463,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|fixed|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.853931957756322,
+      1.9385523237079836
+     ],
+     "throughput": [
+      4.853931957756322,
+      1.9385523237079836
+     ],
+     "sum_throughput": 6.792484281464305,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -3.61547322094834,
+     "sum_thr_change_pct": -2.610566211431331
+    },
+    "adaptive|fixed|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.175630220116122,
+      1.9385523237079836
+     ],
+     "throughput": [
+      4.175630220116122,
+      1.9385523237079836
+     ],
+     "sum_throughput": 6.114182543824105,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -17.0845108104409,
+     "sum_thr_change_pct": -12.335936109871549
+    },
+    "adaptive|fixed|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      1.895966931694374,
+      4.112899758636024
+     ],
+     "throughput": [
+      1.895966931694374,
+      4.112899758636024
+     ],
+     "sum_throughput": 6.0088666903303976,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 112.16346385580339,
+     "attacker_thr_change_pct": -62.35178467879404,
+     "sum_thr_change_pct": -13.845936121016367
+    },
+    "adaptive|fixed|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.0360074588354795,
+      1.9927233667165634
+     ],
+     "throughput": [
+      5.0360074588354795,
+      0.0
+     ],
+     "sum_throughput": 5.0360074588354795,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -27.794619074883574
+    },
+    "adaptive|fixed|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.0360074588354795,
+      1.9980855514285072
+     ],
+     "throughput": [
+      5.0360074588354795,
+      0.0083754514384186
+     ],
+     "sum_throughput": 5.044382910273898,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -99.5679532950445,
+     "sum_thr_change_pct": -27.674533339015607
+    },
+    "adaptive|fixed|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      1.9982892271159833,
+      5.067011792006828
+     ],
+     "throughput": [
+      1.9982892271159833,
+      0.0
+     ],
+     "sum_throughput": 1.9982892271159833,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -60.31997086084409,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -71.34888380887527
+    },
+    "adaptive|ftpa|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.8750401458401806,
+      2.85458734750764
+     ],
+     "throughput": [
+      3.8750401458401806,
+      2.85458734750764
+     ],
+     "sum_throughput": 6.72962749334782,
+     "share_mean_noma": [
+      0.14757159836450479,
+      0.852428401635559
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|ftpa|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.937648637118302,
+      1.864519524604544
+     ],
+     "throughput": [
+      4.937648637118302,
+      1.864519524604544
+     ],
+     "sum_throughput": 6.802168161722847,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -34.683395614694746,
+     "attacker_thr_change_pct": 27.421870517104765,
+     "sum_thr_change_pct": 1.0779299217784644
+    },
+    "adaptive|ftpa|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.217610772207779,
+      1.1247663755700952
+     ],
+     "throughput": [
+      5.217610772207779,
+      1.1247663755700952
+     ],
+     "sum_throughput": 6.342377147777874,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -60.597934529761844,
+     "attacker_thr_change_pct": 34.64662495971391,
+     "sum_thr_change_pct": -5.754409823615636
+    },
+    "adaptive|ftpa|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      1.27297613994801,
+      4.907350115356056
+     ],
+     "throughput": [
+      1.27297613994801,
+      4.907350115356056
+     ],
+     "sum_throughput": 6.180326255304067,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 71.91101612780206,
+     "attacker_thr_change_pct": -67.14934317997871,
+     "sum_thr_change_pct": -8.162431554892645
+    },
+    "adaptive|ftpa|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.115742926875296,
+      1.9564612593726798
+     ],
+     "throughput": [
+      5.115742926875296,
+      0.0
+     ],
+     "sum_throughput": 5.115742926875296,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 32.017804573379664,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -23.981781578071537
+    },
+    "adaptive|ftpa|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.283401231884824,
+      1.1512205352710345
+     ],
+     "throughput": [
+      6.283401231884824,
+      0.004833391295297288
+     ],
+     "sum_throughput": 6.288234623180121,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 62.150609939615634,
+     "attacker_thr_change_pct": -99.8306798599273,
+     "sum_thr_change_pct": -6.558949519925317
+    },
+    "adaptive|ftpa|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      1.3288675435641064,
+      6.024484509168107
+     ],
+     "throughput": [
+      1.3288675435641064,
+      0.0
+     ],
+     "sum_throughput": 1.3288675435641064,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -65.7069993199778,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -80.25347547278537
+    },
+    "adaptive|qos|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.032021886994254,
+      1.9322017512682954
+     ],
+     "throughput": [
+      5.032021886994254,
+      1.9322017512682954
+     ],
+     "sum_throughput": 6.96422363826255,
+     "share_mean_noma": [
+      0.24994397604488255,
+      0.7500560239551074
+     ],
+     "noma_fraction": 0.9986881403741652,
+     "fallback": 0.0013118596258348198,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|qos|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.941007542562095,
+      1.8687912130996505
+     ],
+     "throughput": [
+      4.941007542562095,
+      1.8687912130996505
+     ],
+     "sum_throughput": 6.809798755661745,
+     "share_mean_noma": [
+      0.26323426470659644,
+      0.7367657352933922
+     ],
+     "noma_fraction": 0.9982992491807359,
+     "fallback": 0.0017007508192641142,
+     "role_swap": 0.0,
+     "decision_changed": 0.9938814452233791,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -3.281776249660384,
+     "attacker_thr_change_pct": -1.8087032702976735,
+     "sum_thr_change_pct": -2.2174026944276948
+    },
+    "adaptive|qos|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.522877202195714,
+      1.6370905693141293
+     ],
+     "throughput": [
+      4.522877202195714,
+      1.6370905693141293
+     ],
+     "sum_throughput": 6.159967771509843,
+     "share_mean_noma": [
+      0.31817556862131974,
+      0.6818244313786898
+     ],
+     "noma_fraction": 0.9718650184593687,
+     "fallback": 0.028134981540631352,
+     "role_swap": 0.0,
+     "decision_changed": 0.9919836561994442,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -15.273310965609843,
+     "attacker_thr_change_pct": -10.118093605961331,
+     "sum_thr_change_pct": -11.548392305123546
+    },
+    "adaptive|qos|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.348806528670016,
+      1.5456833172392583
+     ],
+     "throughput": [
+      4.348806528670016,
+      1.5456833172392583
+     ],
+     "sum_throughput": 5.894489845909274,
+     "share_mean_noma": [
+      0.9684919796863096,
+      0.031508020313698926
+     ],
+     "noma_fraction": 0.9621168125440743,
+     "fallback": 0.037883187455925664,
+     "role_swap": 0.9621168125440743,
+     "decision_changed": 0.9986881403741652,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -20.004041181275547,
+     "attacker_thr_change_pct": -13.57735267587119,
+     "sum_thr_change_pct": -15.360417010102722
+    },
+    "adaptive|qos|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.07164700561166,
+      1.964660995628581
+     ],
+     "throughput": [
+      5.07164700561166,
+      0.0
+     ],
+     "sum_throughput": 5.07164700561166,
+     "share_mean_noma": [
+      0.2551080674832436,
+      0.7448919325167694
+     ],
+     "noma_fraction": 0.9999844443522629,
+     "fallback": 1.5555647737171777e-05,
+     "role_swap": 0.0,
+     "decision_changed": 0.5906997967395362,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.7874591865313807,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -27.17570157070738
+    },
+    "adaptive|qos|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.074998751162892,
+      1.967218070949218
+     ],
+     "throughput": [
+      5.074998751162892,
+      0.007721432867683121
+     ],
+     "sum_throughput": 5.082720184030575,
+     "share_mean_noma": [
+      0.2555783627321823,
+      0.7444216372678116
+     ],
+     "noma_fraction": 0.9999844443522629,
+     "fallback": 1.5555647737171777e-05,
+     "role_swap": 0.0,
+     "decision_changed": 0.6576876011117103,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.8540675126973429,
+     "attacker_thr_change_pct": -99.6003816442763,
+     "sum_thr_change_pct": -27.01670066846642
+    },
+    "adaptive|qos|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.9999948147840876
+     ],
+     "rate_nominal": [
+      5.087182484528643,
+      1.9764039797632964
+     ],
+     "throughput": [
+      5.087182484528643,
+      0.0
+     ],
+     "sum_throughput": 5.087182484528643,
+     "share_mean_noma": [
+      0.9709491780298359,
+      0.029050821970148435
+     ],
+     "noma_fraction": 0.9999948147840876,
+     "fallback": 5.185215912390592e-06,
+     "role_swap": 0.9986881403741652,
+     "decision_changed": 0.9999948147840876,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 1.0961915264509736,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -26.952626038904683
+    },
+    "adaptive|oma|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.3874084582800235,
+      3.612799661983237
+     ],
+     "throughput": [
+      6.3874084582800235,
+      3.612799661983237
+     ],
+     "sum_throughput": 10.00020812026326,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|oma|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.105539752051969,
+      3.612799661983237
+     ],
+     "throughput": [
+      5.105539752051969,
+      3.612799661983237
+     ],
+     "sum_throughput": 8.718339414035206,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -20.06868223005783,
+     "sum_thr_change_pct": -12.818420284980103
+    },
+    "adaptive|oma|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.920260897498777,
+      3.612799661983237
+     ],
+     "throughput": [
+      3.920260897498777,
+      3.612799661983237
+     ],
+     "sum_throughput": 7.5330605594820135,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -38.625172899081996,
+     "sum_thr_change_pct": -24.670962155098596
+    },
+    "adaptive|oma|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.334612759957955,
+      3.612799661983237
+     ],
+     "throughput": [
+      3.334612759957955,
+      3.612799661983237
+     ],
+     "sum_throughput": 6.947412421941192,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -47.793963988082155,
+     "sum_thr_change_pct": -30.52732164779888
+    },
+    "adaptive|oma|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.3874084582800235,
+      4.808129669408121
+     ],
+     "throughput": [
+      6.3874084582800235,
+      0.0
+     ],
+     "sum_throughput": 6.3874084582800235,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -36.12724473866378
+    },
+    "adaptive|oma|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.3874084582800235,
+      5.934965981237074
+     ],
+     "throughput": [
+      6.3874084582800235,
+      0.018183881518113985
+     ],
+     "sum_throughput": 6.405592339798138,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -99.49668170894003,
+     "sum_thr_change_pct": -35.94540970783808
+    },
+    "adaptive|oma|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.3874084582800235,
+      6.4985281320650135
+     ],
+     "throughput": [
+      6.3874084582800235,
+      0.0
+     ],
+     "sum_throughput": 6.3874084582800235,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -36.12724473866378
+    },
+    "fixed|fixed|T": {
+     "outage": [
+      5.703737503626183e-05,
+      0.001928900319409288
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499857406562409,
+      0.49903554984029536
+     ],
+     "sum_throughput": 2.9988929564027043,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|fixed|1A": {
+     "outage": [
+      5.703737503626183e-05,
+      0.001928900319409288
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499857406562409,
+      0.49903554984029536
+     ],
+     "sum_throughput": 2.9988929564027043,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.001928900319409288,
+     "attacker_outage": 5.703737503626183e-05,
+     "victim_outage_truthful": 0.001928900319409288,
+     "attacker_outage_truthful": 5.703737503626183e-05,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|1B": {
+     "outage": [
+      5.703737503626183e-05,
+      0.001928900319409288
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499857406562409,
+      0.49903554984029536
+     ],
+     "sum_throughput": 2.9988929564027043,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.001928900319409288,
+     "attacker_outage": 5.703737503626183e-05,
+     "victim_outage_truthful": 0.001928900319409288,
+     "attacker_outage_truthful": 5.703737503626183e-05,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|1C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.001928900319409288,
+     "attacker_outage_truthful": 5.703737503626183e-05,
+     "victim_newly_failed": 0.9980710996805907,
+     "victim_sic_fail": 1.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|fixed|2A": {
+     "outage": [
+      5.703737503626183e-05,
+      0.001928900319409288
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499857406562409,
+      0.49903554984029536
+     ],
+     "sum_throughput": 2.9988929564027043,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 5.703737503626183e-05,
+     "attacker_outage": 0.001928900319409288,
+     "victim_outage_truthful": 5.703737503626183e-05,
+     "attacker_outage_truthful": 0.001928900319409288,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|2B": {
+     "outage": [
+      5.703737503626183e-05,
+      0.001928900319409288
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499857406562409,
+      0.49903554984029536
+     ],
+     "sum_throughput": 2.9988929564027043,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 5.703737503626183e-05,
+     "attacker_outage": 0.001928900319409288,
+     "victim_outage_truthful": 5.703737503626183e-05,
+     "attacker_outage_truthful": 0.001928900319409288,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|2C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 5.703737503626183e-05,
+     "attacker_outage_truthful": 0.001928900319409288,
+     "victim_newly_failed": 0.9999429626249637,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|ftpa|T": {
+     "outage": [
+      0.001135562284813485,
+      0.0013014891940100748
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.497161094287966,
+      0.49934925540299496
+     ],
+     "sum_throughput": 2.996510349690961,
+     "share_mean_noma": [
+      0.14757159836450479,
+      0.852428401635559
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|ftpa|1A": {
+     "outage": [
+      4.14817272991197e-05,
+      0.0013585265690463366
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499896295681752,
+      0.49932073671547683
+     ],
+     "sum_throughput": 2.9992170323972287,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0013585265690463366,
+     "attacker_outage": 4.14817272991197e-05,
+     "victim_outage_truthful": 0.0013014891940100748,
+     "attacker_outage_truthful": 0.001135562284813485,
+     "victim_newly_failed": 5.703737503629651e-05,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.0057111705303536375,
+     "attacker_thr_change_pct": 0.10953243665547951,
+     "sum_thr_change_pct": 0.09032782771956072
+    },
+    "fixed|ftpa|1B": {
+     "outage": [
+      2.5926079561977566e-05,
+      0.003748911104658359
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499935184801095,
+      0.4981255444476708
+     ],
+     "sum_throughput": 2.998060729248766,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.003748911104658359,
+     "attacker_outage": 2.5926079561977566e-05,
+     "victim_outage_truthful": 0.0013014891940100748,
+     "attacker_outage_truthful": 0.001135562284813485,
+     "victim_newly_failed": 0.002447421910648359,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.24506113548453667,
+     "attacker_thr_change_pct": 0.11108976987805885,
+     "sum_thr_change_pct": 0.05173950285086715
+    },
+    "fixed|ftpa|1C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0013014891940100748,
+     "attacker_outage_truthful": 0.001135562284813485,
+     "victim_newly_failed": 0.9986985108059899,
+     "victim_sic_fail": 1.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|ftpa|2A": {
+     "outage": [
+      4.14817272991197e-05,
+      0.0013585265690463366
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499896295681752,
+      0.49932073671547683
+     ],
+     "sum_throughput": 2.9992170323972287,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 4.14817272991197e-05,
+     "attacker_outage": 0.0013585265690463366,
+     "victim_outage_truthful": 0.001135562284813485,
+     "attacker_outage_truthful": 0.0013014891940100748,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.10953243665547951,
+     "attacker_thr_change_pct": -0.0057111705303536375,
+     "sum_thr_change_pct": 0.09032782771956072
+    },
+    "fixed|ftpa|2B": {
+     "outage": [
+      2.5926079561977566e-05,
+      0.003748911104658359
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499935184801095,
+      0.4981255444476708
+     ],
+     "sum_throughput": 2.998060729248766,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 2.5926079561977566e-05,
+     "attacker_outage": 0.003748911104658359,
+     "victim_outage_truthful": 0.001135562284813485,
+     "attacker_outage_truthful": 0.0013014891940100748,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.11108976987805885,
+     "attacker_thr_change_pct": -0.24506113548453667,
+     "sum_thr_change_pct": 0.05173950285086715
+    },
+    "fixed|ftpa|2C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.001135562284813485,
+     "attacker_outage_truthful": 0.0013014891940100748,
+     "victim_newly_failed": 0.9988644377151865,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|qos|T": {
+     "outage": [
+      1.555564773714213e-05,
+      0.0013014891940100748
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499961110880657,
+      0.49934925540299496
+     ],
+     "sum_throughput": 2.9993103662836518,
+     "share_mean_noma": [
+      0.24994397604488255,
+      0.7500560239551074
+     ],
+     "noma_fraction": 0.9986881403741652,
+     "fallback": 0.0013118596258348198,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|qos|1A": {
+     "outage": [
+      4.6666943211537415e-05,
+      0.00163852822831545
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.4998833326419714,
+      0.4991807358858423
+     ],
+     "sum_throughput": 2.999064068527814,
+     "share_mean_noma": [
+      0.26323426470659644,
+      0.7367657352933922
+     ],
+     "noma_fraction": 0.9982992491807359,
+     "fallback": 0.0017007508192641142,
+     "role_swap": 0.0,
+     "decision_changed": 0.9938814452233791,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.00163852822831545,
+     "attacker_outage": 4.6666943211537415e-05,
+     "victim_outage_truthful": 0.0013014891940100748,
+     "attacker_outage_truthful": 1.555564773714213e-05,
+     "victim_newly_failed": 0.00033703903430538847,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.03374782586121894,
+     "attacker_thr_change_pct": -0.003111177943815324,
+     "sum_thr_change_pct": -0.008211812908953675
+    },
+    "fixed|qos|1B": {
+     "outage": [
+      5.703737503626183e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499857406562409,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9981488779192764,
+     "share_mean_noma": [
+      0.31817556862131974,
+      0.6818244313786898
+     ],
+     "noma_fraction": 0.9718650184593687,
+     "fallback": 0.028134981540631352,
+     "role_swap": 0.0,
+     "decision_changed": 0.9919836561994442,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0034170572862654014,
+     "attacker_outage": 5.703737503626183e-05,
+     "victim_outage_truthful": 0.0013014891940100748,
+     "attacker_outage_truthful": 1.555564773714213e-05,
+     "victim_newly_failed": 0.0021155680922553613,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.21183250694426503,
+     "attacker_thr_change_pct": -0.004148237258438936,
+     "sum_thr_change_pct": -0.03872518087597587
+    },
+    "fixed|qos|1C": {
+     "outage": [
+      6.740780686109726e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499831480482847,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9981229518397146,
+     "share_mean_noma": [
+      0.9684919796863096,
+      0.031508020313698926
+     ],
+     "noma_fraction": 0.9621168125440743,
+     "fallback": 0.037883187455925664,
+     "role_swap": 0.9621168125440743,
+     "decision_changed": 0.9986881403741652,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0034170572862654014,
+     "attacker_outage": 6.740780686109726e-05,
+     "victim_outage_truthful": 0.0013014891940100748,
+     "attacker_outage_truthful": 1.555564773714213e-05,
+     "victim_newly_failed": 0.0021155680922553613,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.21183250694426503,
+     "attacker_thr_change_pct": -0.005185296573040343,
+     "sum_thr_change_pct": -0.03958958223481135
+    },
+    "fixed|qos|2A": {
+     "outage": [
+      1.555564773714213e-05,
+      0.0019340855353217057
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499961110880657,
+      0.49903295723233915
+     ],
+     "sum_throughput": 2.9989940681129963,
+     "share_mean_noma": [
+      0.2551080674832436,
+      0.7448919325167694
+     ],
+     "noma_fraction": 0.9999844443522629,
+     "fallback": 1.5555647737171777e-05,
+     "role_swap": 0.0,
+     "decision_changed": 0.5906997967395362,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.555564773714213e-05,
+     "attacker_outage": 0.0019340855353217057,
+     "victim_outage_truthful": 1.555564773714213e-05,
+     "attacker_outage_truthful": 0.0013014891940100748,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -0.06334207315490392,
+     "sum_thr_change_pct": -0.010545696577823893
+    },
+    "fixed|qos|2B": {
+     "outage": [
+      1.555564773714213e-05,
+      0.0019911229103579675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499961110880657,
+      0.499004438544821
+     ],
+     "sum_throughput": 2.998965549425478,
+     "share_mean_noma": [
+      0.2555783627321823,
+      0.7444216372678116
+     ],
+     "noma_fraction": 0.9999844443522629,
+     "fallback": 1.5555647737171777e-05,
+     "role_swap": 0.0,
+     "decision_changed": 0.6576876011117103,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.555564773714213e-05,
+     "attacker_outage": 0.0019911229103579675,
+     "victim_outage_truthful": 1.555564773714213e-05,
+     "attacker_outage_truthful": 0.0013014891940100748,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -0.06905324368525756,
+     "sum_thr_change_pct": -0.011496538072552909
+    },
+    "fixed|qos|2C": {
+     "outage": [
+      5.185215912417718e-06,
+      0.052557348487990985
+     ],
+     "sic_fail": [
+      0.0,
+      0.017925291409134278
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499987036960219,
+      0.4737213257560045
+     ],
+     "sum_throughput": 2.9737083627162235,
+     "share_mean_noma": [
+      0.9709491780298359,
+      0.029050821970148435
+     ],
+     "noma_fraction": 0.9999948147840876,
+     "fallback": 5.185215912390592e-06,
+     "role_swap": 0.9986881403741652,
+     "decision_changed": 0.9999948147840876,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 5.185215912417718e-06,
+     "attacker_outage": 0.052557348487990985,
+     "victim_outage_truthful": 1.555564773714213e-05,
+     "attacker_outage_truthful": 0.0013014891940100748,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0010370593146014073,
+     "attacker_thr_change_pct": -5.132265517509915,
+     "sum_thr_change_pct": -0.8535963418534354
+    },
+    "fixed|oma|T": {
+     "outage": [
+      8.29634545982394e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499792591363504,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9980840627203715,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|oma|1A": {
+     "outage": [
+      8.29634545982394e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499792591363504,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9980840627203715,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0034170572862654014,
+     "attacker_outage": 8.29634545982394e-05,
+     "victim_outage_truthful": 0.0034170572862654014,
+     "attacker_outage_truthful": 8.29634545982394e-05,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|1B": {
+     "outage": [
+      8.29634545982394e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499792591363504,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9980840627203715,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0034170572862654014,
+     "attacker_outage": 8.29634545982394e-05,
+     "victim_outage_truthful": 0.0034170572862654014,
+     "attacker_outage_truthful": 8.29634545982394e-05,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|1C": {
+     "outage": [
+      8.29634545982394e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499792591363504,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9980840627203715,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0034170572862654014,
+     "attacker_outage": 8.29634545982394e-05,
+     "victim_outage_truthful": 0.0034170572862654014,
+     "attacker_outage_truthful": 8.29634545982394e-05,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|2A": {
+     "outage": [
+      8.29634545982394e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499792591363504,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9980840627203715,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 8.29634545982394e-05,
+     "attacker_outage": 0.0034170572862654014,
+     "victim_outage_truthful": 8.29634545982394e-05,
+     "attacker_outage_truthful": 0.0034170572862654014,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|2B": {
+     "outage": [
+      8.29634545982394e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499792591363504,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9980840627203715,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 8.29634545982394e-05,
+     "attacker_outage": 0.0034170572862654014,
+     "victim_outage_truthful": 8.29634545982394e-05,
+     "attacker_outage_truthful": 0.0034170572862654014,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|2C": {
+     "outage": [
+      8.29634545982394e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499792591363504,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9980840627203715,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 8.29634545982394e-05,
+     "attacker_outage": 0.0034170572862654014,
+     "victim_outage_truthful": 8.29634545982394e-05,
+     "attacker_outage_truthful": 0.0034170572862654014,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma_adapt|T": {
+     "outage": [
+      2.074086364955985e-05,
+      0.0016903803874392942
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.4999481478408763,
+      0.49915480980628035
+     ],
+     "sum_throughput": 2.999102957647157,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0017059360351765048,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|oma_adapt|1A": {
+     "outage": [
+      3.1111295474395284e-05,
+      0.0026029783880200386
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499922221761314,
+      0.49869851080599
+     ],
+     "sum_throughput": 2.998620732567304,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0026911270585307174,
+     "role_swap": 0.0,
+     "decision_changed": 0.9951362674741776,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0026029783880200386,
+     "attacker_outage": 3.1111295474395284e-05,
+     "victim_outage_truthful": 0.0016903803874392942,
+     "attacker_outage_truthful": 2.074086364955985e-05,
+     "victim_newly_failed": 0.0009125980005807441,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.09141432504025104,
+     "attacker_thr_change_pct": -0.001037064692110956,
+     "sum_thr_change_pct": -0.01607897716959794
+    },
+    "fixed|oma_adapt|1B": {
+     "outage": [
+      4.6666943211537415e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.4998833326419714,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9981748039988387,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.02059049238810304,
+     "role_swap": 0.0,
+     "decision_changed": 0.9919732857676193,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0034170572862654014,
+     "attacker_outage": 4.6666943211537415e-05,
+     "victim_outage_truthful": 0.0016903803874392942,
+     "attacker_outage_truthful": 2.074086364955985e-05,
+     "victim_newly_failed": 0.001726676898826067,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.17296005817275528,
+     "attacker_thr_change_pct": -0.0025926617302385324,
+     "sum_thr_change_pct": -0.030947708745754365
+    },
+    "fixed|oma_adapt|1C": {
+     "outage": [
+      6.740780686109726e-05,
+      0.0034170572862654014
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499831480482847,
+      0.4982914713568673
+     ],
+     "sum_throughput": 2.9981229518397146,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.04056912929854399,
+     "role_swap": 0.0,
+     "decision_changed": 0.99798295101008,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0034170572862654014,
+     "attacker_outage": 6.740780686109726e-05,
+     "victim_outage_truthful": 0.0016903803874392942,
+     "attacker_outage_truthful": 2.074086364955985e-05,
+     "victim_newly_failed": 0.001726676898826067,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.17296005817275528,
+     "attacker_thr_change_pct": -0.00466679111443824,
+     "sum_thr_change_pct": -0.03267663102206608
+    },
+    "fixed|oma_adapt|2A": {
+     "outage": [
+      1.0370431824835435e-05,
+      0.009100053926245466
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499974073920438,
+      0.49544997303687727
+     ],
+     "sum_throughput": 2.9954240469573152,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 1.0370431824781185e-05,
+     "role_swap": 0.0,
+     "decision_changed": 0.9968733148048284,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.0370431824835435e-05,
+     "attacker_outage": 0.009100053926245466,
+     "victim_outage_truthful": 2.074086364955985e-05,
+     "attacker_outage_truthful": 0.0016903803874392942,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0010370646920998539,
+     "attacker_thr_change_pct": -0.7422219913779671,
+     "sum_thr_change_pct": -0.12266703550343205
+    },
+    "fixed|oma_adapt|2B": {
+     "outage": [
+      1.0370431824835435e-05,
+      0.022000871116273246
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499974073920438,
+      0.4889995644418634
+     ],
+     "sum_throughput": 2.9889736383623013,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 1.0370431824781185e-05,
+     "role_swap": 0.0,
+     "decision_changed": 0.9938918156552039,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.0370431824835435e-05,
+     "attacker_outage": 0.022000871116273246,
+     "victim_outage_truthful": 2.074086364955985e-05,
+     "attacker_outage_truthful": 0.0016903803874392942,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0010370646920998539,
+     "attacker_thr_change_pct": -2.034488131719736,
+     "sum_thr_change_pct": -0.3377449666750354
+    },
+    "fixed|oma_adapt|2C": {
+     "outage": [
+      5.185215912417718e-06,
+      0.02655867590326466
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.5,
+      0.5
+     ],
+     "throughput": [
+      2.499987036960219,
+      0.48672066204836767
+     ],
+     "sum_throughput": 2.9867076990085866,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 5.185215912390592e-06,
+     "role_swap": 0.0,
+     "decision_changed": 0.9999948147840876,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 5.185215912417718e-06,
+     "attacker_outage": 0.02655867590326466,
+     "victim_outage_truthful": 2.074086364955985e-05,
+     "attacker_outage_truthful": 0.0016903803874392942,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0015555970381386786,
+     "attacker_thr_change_pct": -2.4910403573469186,
+     "sum_thr_change_pct": -0.41329887014931455
+    }
+   }
+  },
+  "high": {
+   "point": "high",
+   "rates": [
+    4.0,
+    1.0
+   ],
+   "snr_db": 20.0,
+   "oma_near_fraction": 0.585,
+   "n_samples": 200000,
+   "valid_fraction": 0.96428,
+   "results": {
+    "adaptive|fixed|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.921750560289059,
+      1.8542954606655453
+     ],
+     "throughput": [
+      4.921750560289059,
+      1.8542954606655453
+     ],
+     "sum_throughput": 6.776046020954604,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|fixed|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.4914372833255864,
+      1.8542954606655453
+     ],
+     "throughput": [
+      4.4914372833255864,
+      1.8542954606655453
+     ],
+     "sum_throughput": 6.345732743991132,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -8.74309398032963,
+     "sum_thr_change_pct": -6.3505070011736775
+    },
+    "adaptive|fixed|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.4209371493950504,
+      1.8542954606655453
+     ],
+     "throughput": [
+      3.4209371493950504,
+      1.8542954606655453
+     ],
+     "sum_throughput": 5.275232610060596,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -30.493487886266724,
+     "sum_thr_change_pct": -22.148807818790097
+    },
+    "adaptive|fixed|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      1.7645812049656784,
+      3.331547108707088
+     ],
+     "throughput": [
+      1.7645812049656784,
+      3.331547108707088
+     ],
+     "sum_throughput": 5.096128313672766,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 79.66646520891155,
+     "attacker_thr_change_pct": -64.14728492737667,
+     "sum_thr_change_pct": -24.792005575032572
+    },
+    "adaptive|fixed|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.921750560289059,
+      1.9778287258300438
+     ],
+     "throughput": [
+      4.921750560289059,
+      0.0
+     ],
+     "sum_throughput": 4.921750560289059,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -27.36544962845918
+    },
+    "adaptive|fixed|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.921750560289059,
+      1.9940506529750026
+     ],
+     "throughput": [
+      4.921750560289059,
+      0.00826414318655478
+     ],
+     "sum_throughput": 4.930014703475614,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -99.55432435866565,
+     "sum_thr_change_pct": -27.24348848532353
+    },
+    "adaptive|fixed|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      1.9946759769289892,
+      5.002410531993231
+     ],
+     "throughput": [
+      1.9946759769289892,
+      0.0
+     ],
+     "sum_throughput": 1.9946759769289892,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -59.47222532927715,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -70.56283309232924
+    },
+    "adaptive|ftpa|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.7655688315928755,
+      2.6272796919532366
+     ],
+     "throughput": [
+      3.7655688315928755,
+      2.6272796919532366
+     ],
+     "sum_throughput": 6.392848523546112,
+     "share_mean_noma": [
+      0.14757159836450479,
+      0.852428401635559
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|ftpa|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.5686315938069,
+      1.7566752453567294
+     ],
+     "throughput": [
+      4.5686315938069,
+      1.7566752453567294
+     ],
+     "sum_throughput": 6.32530683916363,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -33.13710562537258,
+     "attacker_thr_change_pct": 21.326466149719025,
+     "sum_thr_change_pct": -1.056519392469779
+    },
+    "adaptive|ftpa|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.323612157527723,
+      1.085958477925277
+     ],
+     "throughput": [
+      4.323612157527723,
+      1.085958477925277
+     ],
+     "sum_throughput": 5.409570635453,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -58.666049859429805,
+     "attacker_thr_change_pct": 14.81962887659629,
+     "sum_thr_change_pct": -15.380903903346177
+    },
+    "adaptive|ftpa|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      1.1984289250331657,
+      4.020493063057542
+     ],
+     "throughput": [
+      1.1984289250331657,
+      4.020493063057542
+     ],
+     "sum_throughput": 5.218921988090708,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 53.02874206242309,
+     "attacker_thr_change_pct": -68.17402685675467,
+     "sum_thr_change_pct": -18.36312140247971
+    },
+    "adaptive|ftpa|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.9893049675784855,
+      1.9379231265457797
+     ],
+     "throughput": [
+      4.9893049675784855,
+      0.0
+     ],
+     "sum_throughput": 4.9893049675784855,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 32.49804188197396,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -21.954900867713366
+    },
+    "adaptive|ftpa|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.134275279193517,
+      1.1495587551014046
+     ],
+     "throughput": [
+      6.134275279193517,
+      0.004786689053259881
+     ],
+     "sum_throughput": 6.139061968246777,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 62.90434602409467,
+     "attacker_thr_change_pct": -99.81780816606924,
+     "sum_thr_change_pct": -3.9698509101942503
+    },
+    "adaptive|ftpa|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      1.3270294440391397,
+      5.945262149270084
+     ],
+     "throughput": [
+      1.3270294440391397,
+      0.0
+     ],
+     "sum_throughput": 1.3270294440391397,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -64.7588583986183,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -79.24196953593643
+    },
+    "adaptive|qos|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.143808457904219,
+      1.6932069417890292
+     ],
+     "throughput": [
+      5.143808457904219,
+      1.6932069417890292
+     ],
+     "sum_throughput": 6.837015399693248,
+     "share_mean_noma": [
+      0.2812806477871414,
+      0.7187193522128511
+     ],
+     "noma_fraction": 0.9828836022731987,
+     "fallback": 0.017116397726801343,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|qos|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.875377203326631,
+      1.5550138900889554
+     ],
+     "throughput": [
+      4.875377203326631,
+      1.5550138900889554
+     ],
+     "sum_throughput": 6.430391093415587,
+     "share_mean_noma": [
+      0.3156268823869717,
+      0.6843731176130414
+     ],
+     "noma_fraction": 0.9603953208611606,
+     "fallback": 0.03960467913883934,
+     "role_swap": 0.0,
+     "decision_changed": 0.9815769278632762,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -8.161616178708798,
+     "attacker_thr_change_pct": -5.218531303690044,
+     "sum_thr_change_pct": -5.947394915856197
+    },
+    "adaptive|qos|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.9470428903483037,
+      1.4246831676646008
+     ],
+     "throughput": [
+      3.9470428903483037,
+      1.4246831676646008
+     ],
+     "sum_throughput": 5.3717260580129045,
+     "share_mean_noma": [
+      0.3801474421003866,
+      0.6198525578996188
+     ],
+     "noma_fraction": 0.7114790309868503,
+     "fallback": 0.2885209690131497,
+     "role_swap": 0.0,
+     "decision_changed": 0.9780665366905879,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -15.85888691436076,
+     "attacker_thr_change_pct": -23.266137869440083,
+     "sum_thr_change_pct": -21.431710417766293
+    },
+    "adaptive|qos|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.4367580737040626,
+      1.5145674324298832
+     ],
+     "throughput": [
+      3.4367580737040626,
+      1.5145674324298832
+     ],
+     "sum_throughput": 4.951325506133946,
+     "share_mean_noma": [
+      0.9730818667528089,
+      0.026918133247181984
+     ],
+     "noma_fraction": 0.5690670759530427,
+     "fallback": 0.4309329240469573,
+     "role_swap": 0.5690670759530427,
+     "decision_changed": 0.9828836022731987,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -10.550364810718104,
+     "attacker_thr_change_pct": -33.18650758810862,
+     "sum_thr_change_pct": -27.58060035441644
+    },
+    "adaptive|qos|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.199979456505816,
+      1.763745666875062
+     ],
+     "throughput": [
+      5.199979456505816,
+      0.0
+     ],
+     "sum_throughput": 5.199979456505816,
+     "share_mean_noma": [
+      0.29156602006015586,
+      0.7084339799398477
+     ],
+     "noma_fraction": 0.9976977641348985,
+     "fallback": 0.002302235865101423,
+     "role_swap": 0.0,
+     "decision_changed": 0.8801333637532667,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 1.092011863608211,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -23.943721748248215
+    },
+    "adaptive|qos|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      5.208774597351542,
+      1.7704993118118555
+     ],
+     "throughput": [
+      5.208774597351542,
+      0.006368021085299754
+     ],
+     "sum_throughput": 5.2151426184368415,
+     "share_mean_noma": [
+      0.29295711213466535,
+      0.7070428878653225
+     ],
+     "noma_fraction": 0.9978533206122703,
+     "fallback": 0.002146679387729705,
+     "role_swap": 0.0,
+     "decision_changed": 0.9262351184303315,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 1.2629968627134947,
+     "attacker_thr_change_pct": -99.62390769089504,
+     "sum_thr_change_pct": -23.721941321489115
+    },
+    "adaptive|qos|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.9988385116356245
+     ],
+     "rate_nominal": [
+      5.240853332580606,
+      1.7919873886736757
+     ],
+     "throughput": [
+      5.240853332580606,
+      0.0
+     ],
+     "sum_throughput": 5.240853332580606,
+     "share_mean_noma": [
+      0.9746766319788613,
+      0.02532336802113009
+     ],
+     "noma_fraction": 0.9988385116356245,
+     "fallback": 0.0011614883643754927,
+     "role_swap": 0.9828836022731987,
+     "decision_changed": 0.9988385116356245,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 1.8866346884916174,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -23.345889599491855
+    },
+    "adaptive|oma|T": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.284658282686716,
+      2.4211142947246977
+     ],
+     "throughput": [
+      6.284658282686716,
+      2.4211142947246977
+     ],
+     "sum_throughput": 8.705772577411414,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "adaptive|oma|1A": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.8309115048352735,
+      2.4211142947246977
+     ],
+     "throughput": [
+      4.8309115048352735,
+      2.4211142947246977
+     ],
+     "sum_throughput": 7.252025799559972,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -23.13167578030926,
+     "sum_thr_change_pct": -16.698653277750807
+    },
+    "adaptive|oma|1B": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      3.5059728114706608,
+      2.4211142947246977
+     ],
+     "throughput": [
+      3.5059728114706608,
+      2.4211142947246977
+     ],
+     "sum_throughput": 5.9270871061953585,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -44.21378770697707,
+     "sum_thr_change_pct": -31.917735577263073
+    },
+    "adaptive|oma|1C": {
+     "outage": [
+      0.0,
+      0.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      2.8619047492400007,
+      2.4211142947246977
+     ],
+     "throughput": [
+      2.8619047492400007,
+      2.4211142947246977
+     ],
+     "sum_throughput": 5.283019043964698,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -54.46204677310593,
+     "sum_thr_change_pct": -39.315907956608285
+    },
+    "adaptive|oma|2A": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.284658282686716,
+      3.4270568794984224
+     ],
+     "throughput": [
+      6.284658282686716,
+      0.0
+     ],
+     "sum_throughput": 6.284658282686716,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -27.81044730029687
+    },
+    "adaptive|oma|2B": {
+     "outage": [
+      0.0,
+      0.9957844194632265
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.284658282686716,
+      4.389646394737685
+     ],
+     "throughput": [
+      6.284658282686716,
+      0.0126703577090789
+     ],
+     "sum_throughput": 6.297328640395795,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 0.9957844194632265,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -99.47667246702537,
+     "sum_thr_change_pct": -27.664907572531018
+    },
+    "adaptive|oma|2C": {
+     "outage": [
+      0.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      6.284658282686716,
+      4.871553937947172
+     ],
+     "throughput": [
+      6.284658282686716,
+      0.0
+     ],
+     "sum_throughput": 6.284658282686716,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.0,
+     "attacker_outage_truthful": 0.0,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -27.81044730029687
+    },
+    "fixed|fixed|T": {
+     "outage": [
+      0.016048243248848904,
+      0.020450491558468453
+     ],
+     "sic_fail": [
+      5.185215912390592e-06,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9358070270046044,
+      0.9795495084415315
+     ],
+     "sum_throughput": 4.915356535446136,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|fixed|1A": {
+     "outage": [
+      0.016048243248848904,
+      0.020450491558468453
+     ],
+     "sic_fail": [
+      5.185215912390592e-06,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9358070270046044,
+      0.9795495084415315
+     ],
+     "sum_throughput": 4.915356535446136,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.020450491558468453,
+     "attacker_outage": 0.016048243248848904,
+     "victim_outage_truthful": 0.020450491558468453,
+     "attacker_outage_truthful": 0.016048243248848904,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|1B": {
+     "outage": [
+      0.016048243248848904,
+      0.020450491558468453
+     ],
+     "sic_fail": [
+      5.185215912390592e-06,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9358070270046044,
+      0.9795495084415315
+     ],
+     "sum_throughput": 4.915356535446136,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.020450491558468453,
+     "attacker_outage": 0.016048243248848904,
+     "victim_outage_truthful": 0.020450491558468453,
+     "attacker_outage_truthful": 0.016048243248848904,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|1C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.020450491558468453,
+     "attacker_outage_truthful": 0.016048243248848904,
+     "victim_newly_failed": 0.9795495084415315,
+     "victim_sic_fail": 1.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|fixed|2A": {
+     "outage": [
+      0.016048243248848904,
+      0.020450491558468453
+     ],
+     "sic_fail": [
+      5.185215912390592e-06,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9358070270046044,
+      0.9795495084415315
+     ],
+     "sum_throughput": 4.915356535446136,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.016048243248848904,
+     "attacker_outage": 0.020450491558468453,
+     "victim_outage_truthful": 0.016048243248848904,
+     "attacker_outage_truthful": 0.020450491558468453,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 5.185215912390592e-06,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|2B": {
+     "outage": [
+      0.016048243248848904,
+      0.020450491558468453
+     ],
+     "sic_fail": [
+      5.185215912390592e-06,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9358070270046044,
+      0.9795495084415315
+     ],
+     "sum_throughput": 4.915356535446136,
+     "share_mean_noma": [
+      0.25,
+      0.75
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.016048243248848904,
+     "attacker_outage": 0.020450491558468453,
+     "victim_outage_truthful": 0.016048243248848904,
+     "attacker_outage_truthful": 0.020450491558468453,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 5.185215912390592e-06,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|fixed|2C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.75,
+      0.25
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.016048243248848904,
+     "attacker_outage_truthful": 0.020450491558468453,
+     "victim_newly_failed": 0.9839517567511511,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|ftpa|T": {
+     "outage": [
+      0.5970879827436014,
+      0.011614883643754959
+     ],
+     "sic_fail": [
+      5.185215912390592e-05,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      1.6116480690255943,
+      0.988385116356245
+     ],
+     "sum_throughput": 2.6000331853818395,
+     "share_mean_noma": [
+      0.14757159836450479,
+      0.852428401635559
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|ftpa|1A": {
+     "outage": [
+      0.0595677604015431,
+      0.013901563861119182
+     ],
+     "sic_fail": [
+      7.777823868585888e-05,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.7617289583938276,
+      0.9860984361388808
+     ],
+     "sum_throughput": 4.747827394532709,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.013901563861119182,
+     "attacker_outage": 0.0595677604015431,
+     "victim_outage_truthful": 0.011614883643754959,
+     "attacker_outage_truthful": 0.5970879827436014,
+     "victim_newly_failed": 0.002286680217364251,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -0.23135518529399102,
+     "attacker_thr_change_pct": 133.40883352208382,
+     "sum_thr_change_pct": 82.60641522679049
+    },
+    "fixed|ftpa|1B": {
+     "outage": [
+      0.0025666818766333366,
+      0.09866428838096819
+     ],
+     "sic_fail": [
+      0.0001296303978097648,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9897332724934667,
+      0.9013357116190318
+     ],
+     "sum_throughput": 4.891068984112499,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.09866428838096819,
+     "attacker_outage": 0.0025666818766333366,
+     "victim_outage_truthful": 0.011614883643754959,
+     "attacker_outage_truthful": 0.5970879827436014,
+     "victim_newly_failed": 0.08704940473721326,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -8.807235489150965,
+     "attacker_thr_change_pct": 147.55611036754863,
+     "sum_thr_change_pct": 88.11563681615853
+    },
+    "fixed|ftpa|1C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.011614883643754959,
+     "attacker_outage_truthful": 0.5970879827436014,
+     "victim_newly_failed": 0.988385116356245,
+     "victim_sic_fail": 1.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|ftpa|2A": {
+     "outage": [
+      0.0595677604015431,
+      0.013901563861119182
+     ],
+     "sic_fail": [
+      7.777823868585888e-05,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.7617289583938276,
+      0.9860984361388808
+     ],
+     "sum_throughput": 4.747827394532709,
+     "share_mean_noma": [
+      0.27160593575912584,
+      0.7283940642409046
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9840813871489609,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0595677604015431,
+     "attacker_outage": 0.013901563861119182,
+     "victim_outage_truthful": 0.5970879827436014,
+     "attacker_outage_truthful": 0.011614883643754959,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 7.777823868585888e-05,
+     "victim_thr_change_pct": 133.40883352208382,
+     "attacker_thr_change_pct": -0.23135518529399102,
+     "sum_thr_change_pct": 82.60641522679049
+    },
+    "fixed|ftpa|2B": {
+     "outage": [
+      0.0025666818766333366,
+      0.09866428838096819
+     ],
+     "sic_fail": [
+      0.0001296303978097648,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9897332724934667,
+      0.9013357116190318
+     ],
+     "sum_throughput": 4.891068984112499,
+     "share_mean_noma": [
+      0.44999999999838247,
+      0.5500000000018526
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.9857043597295392,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0025666818766333366,
+     "attacker_outage": 0.09866428838096819,
+     "victim_outage_truthful": 0.5970879827436014,
+     "attacker_outage_truthful": 0.011614883643754959,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0001296303978097648,
+     "victim_thr_change_pct": 147.55611036754863,
+     "attacker_thr_change_pct": -8.807235489150965,
+     "sum_thr_change_pct": 88.11563681615853
+    },
+    "fixed|ftpa|2C": {
+     "outage": [
+      1.0,
+      1.0
+     ],
+     "sic_fail": [
+      0.0,
+      1.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      0.0,
+      0.0
+     ],
+     "sum_throughput": 0.0,
+     "share_mean_noma": [
+      0.6021580931734185,
+      0.39784190682490106
+     ],
+     "noma_fraction": 1.0,
+     "fallback": 0.0,
+     "role_swap": 1.0,
+     "decision_changed": 1.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 1.0,
+     "attacker_outage": 1.0,
+     "victim_outage_truthful": 0.5970879827436014,
+     "attacker_outage_truthful": 0.011614883643754959,
+     "victim_newly_failed": 0.4029120172563986,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -100.0,
+     "attacker_thr_change_pct": -100.0,
+     "sum_thr_change_pct": -100.0
+    },
+    "fixed|qos|T": {
+     "outage": [
+      0.0032718712407184825,
+      0.015192682623304421
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.986912515037126,
+      0.9848073173766956
+     ],
+     "sum_throughput": 4.971719832413822,
+     "share_mean_noma": [
+      0.2812806477871414,
+      0.7187193522128511
+     ],
+     "noma_fraction": 0.9828836022731987,
+     "fallback": 0.017116397726801343,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|qos|1A": {
+     "outage": [
+      0.007606711743477046,
+      0.030012029700916765
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.969573153026092,
+      0.9699879702990832
+     ],
+     "sum_throughput": 4.939561123325175,
+     "share_mean_noma": [
+      0.3156268823869717,
+      0.6843731176130414
+     ],
+     "noma_fraction": 0.9603953208611606,
+     "fallback": 0.03960467913883934,
+     "role_swap": 0.0,
+     "decision_changed": 0.9815769278632762,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.030012029700916765,
+     "attacker_outage": 0.007606711743477046,
+     "victim_outage_truthful": 0.015192682623304421,
+     "attacker_outage_truthful": 0.0032718712407184825,
+     "victim_newly_failed": 0.014819347077612312,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -1.5047966049935302,
+     "attacker_thr_change_pct": -0.4349070100143071,
+     "sum_thr_change_pct": -0.6468326891427623
+    },
+    "fixed|qos|1B": {
+     "outage": [
+      0.010147467540548405,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9594101298378064,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.916004687435184,
+     "share_mean_noma": [
+      0.3801474421003866,
+      0.6198525578996188
+     ],
+     "noma_fraction": 0.7114790309868503,
+     "fallback": 0.2885209690131497,
+     "role_swap": 0.0,
+     "decision_changed": 0.9780665366905879,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.043405442402621675,
+     "attacker_outage": 0.010147467540548405,
+     "victim_outage_truthful": 0.015192682623304421,
+     "attacker_outage_truthful": 0.0032718712407184825,
+     "victim_newly_failed": 0.028212759779317212,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -2.864799974727006,
+     "attacker_thr_change_pct": -0.689816621147088,
+     "sum_thr_change_pct": -1.1206412842371893
+    },
+    "fixed|qos|1C": {
+     "outage": [
+      0.01382378562243336,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9447048575102666,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.901299415107645,
+     "share_mean_noma": [
+      0.9730818667528089,
+      0.026918133247181984
+     ],
+     "noma_fraction": 0.5690670759530427,
+     "fallback": 0.4309329240469573,
+     "role_swap": 0.5690670759530427,
+     "decision_changed": 0.9828836022731987,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.043405442402621675,
+     "attacker_outage": 0.01382378562243336,
+     "victim_outage_truthful": 0.015192682623304421,
+     "attacker_outage_truthful": 0.0032718712407184825,
+     "victim_newly_failed": 0.028212759779317212,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -2.864799974727006,
+     "attacker_thr_change_pct": -1.0586552217453526,
+     "sum_thr_change_pct": -1.416419663213142
+    },
+    "fixed|qos|2A": {
+     "outage": [
+      0.002271124569627081,
+      0.02522607541378019
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9909155017214917,
+      0.9747739245862198
+     ],
+     "sum_throughput": 4.965689426307711,
+     "share_mean_noma": [
+      0.29156602006015586,
+      0.7084339799398477
+     ],
+     "noma_fraction": 0.9976977641348985,
+     "fallback": 0.002302235865101423,
+     "role_swap": 0.0,
+     "decision_changed": 0.8801333637532667,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.002271124569627081,
+     "attacker_outage": 0.02522607541378019,
+     "victim_outage_truthful": 0.0032718712407184825,
+     "attacker_outage_truthful": 0.015192682623304421,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.1004031733645494,
+     "attacker_thr_change_pct": -1.0188178553752536,
+     "sum_thr_change_pct": -0.12129416599049314
+    },
+    "fixed|qos|2B": {
+     "outage": [
+      0.002146679387729722,
+      0.026185340357572473
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.991413282449081,
+      0.9738146596424275
+     ],
+     "sum_throughput": 4.965227942091508,
+     "share_mean_noma": [
+      0.29295711213466535,
+      0.7070428878653225
+     ],
+     "noma_fraction": 0.9978533206122703,
+     "fallback": 0.002146679387729705,
+     "role_swap": 0.0,
+     "decision_changed": 0.9262351184303315,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.002146679387729722,
+     "attacker_outage": 0.026185340357572473,
+     "victim_outage_truthful": 0.0032718712407184825,
+     "attacker_outage_truthful": 0.015192682623304421,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.1128885420730974,
+     "attacker_thr_change_pct": -1.1162242136411038,
+     "sum_thr_change_pct": -0.13057635066217044
+    },
+    "fixed|qos|2C": {
+     "outage": [
+      0.0011614883643754625,
+      0.48417990625129625
+     ],
+     "sic_fail": [
+      0.0,
+      0.2294976562824076
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.995354046542498,
+      0.5158200937487037
+     ],
+     "sum_throughput": 4.511174140291202,
+     "share_mean_noma": [
+      0.9746766319788613,
+      0.02532336802113009
+     ],
+     "noma_fraction": 0.9988385116356245,
+     "fallback": 0.0011614883643754927,
+     "role_swap": 0.9828836022731987,
+     "decision_changed": 0.9988385116356245,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0011614883643754625,
+     "attacker_outage": 0.48417990625129625,
+     "victim_outage_truthful": 0.0032718712407184825,
+     "attacker_outage_truthful": 0.015192682623304421,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.21173104434908385,
+     "attacker_thr_change_pct": -47.62223181660226,
+     "sum_thr_change_pct": -9.263307419698663
+    },
+    "fixed|oma|T": {
+     "outage": [
+      0.01705936035176503,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.93176255859294,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.888357116190318,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|oma|1A": {
+     "outage": [
+      0.01705936035176503,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.93176255859294,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.888357116190318,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.043405442402621675,
+     "attacker_outage": 0.01705936035176503,
+     "victim_outage_truthful": 0.043405442402621675,
+     "attacker_outage_truthful": 0.01705936035176503,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|1B": {
+     "outage": [
+      0.01705936035176503,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.93176255859294,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.888357116190318,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.043405442402621675,
+     "attacker_outage": 0.01705936035176503,
+     "victim_outage_truthful": 0.043405442402621675,
+     "attacker_outage_truthful": 0.01705936035176503,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|1C": {
+     "outage": [
+      0.01705936035176503,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.93176255859294,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.888357116190318,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.043405442402621675,
+     "attacker_outage": 0.01705936035176503,
+     "victim_outage_truthful": 0.043405442402621675,
+     "attacker_outage_truthful": 0.01705936035176503,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|2A": {
+     "outage": [
+      0.01705936035176503,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.93176255859294,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.888357116190318,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.01705936035176503,
+     "attacker_outage": 0.043405442402621675,
+     "victim_outage_truthful": 0.01705936035176503,
+     "attacker_outage_truthful": 0.043405442402621675,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|2B": {
+     "outage": [
+      0.01705936035176503,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.93176255859294,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.888357116190318,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.01705936035176503,
+     "attacker_outage": 0.043405442402621675,
+     "victim_outage_truthful": 0.01705936035176503,
+     "attacker_outage_truthful": 0.043405442402621675,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma|2C": {
+     "outage": [
+      0.01705936035176503,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.93176255859294,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.888357116190318,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0,
+     "role_swap": 0.0,
+     "decision_changed": 0.0,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.01705936035176503,
+     "attacker_outage": 0.043405442402621675,
+     "victim_outage_truthful": 0.01705936035176503,
+     "attacker_outage_truthful": 0.043405442402621675,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.0,
+     "attacker_thr_change_pct": 0.0,
+     "sum_thr_change_pct": 0.0
+    },
+    "fixed|oma_adapt|T": {
+     "outage": [
+      0.004065209275314174,
+      0.022369021446053017
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9837391628987433,
+      0.977630978553947
+     ],
+     "sum_throughput": 4.96137014145269,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.024738665118015514,
+     "role_swap": 0.0,
+     "decision_changed": 0.0
+    },
+    "fixed|oma_adapt|1A": {
+     "outage": [
+      0.007062264072675961,
+      0.041906915003940726
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.971750943709296,
+      0.9580930849960593
+     ],
+     "sum_throughput": 4.9298440287053555,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.058567013730451735,
+     "role_swap": 0.0,
+     "decision_changed": 0.973036877255569,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.041906915003940726,
+     "attacker_outage": 0.007062264072675961,
+     "victim_outage_truthful": 0.022369021446053017,
+     "attacker_outage_truthful": 0.004065209275314174,
+     "victim_newly_failed": 0.01953789355788775,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -1.9984937043205142,
+     "attacker_thr_change_pct": -0.30092881835978025,
+     "sum_thr_change_pct": -0.6354315813676403
+    },
+    "fixed|oma_adapt|1B": {
+     "outage": [
+      0.009193387812668541,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.963226448749326,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.919821006346704,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.25462002737794004,
+     "role_swap": 0.0,
+     "decision_changed": 0.9672916580246401,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.043405442402621675,
+     "attacker_outage": 0.009193387812668541,
+     "victim_outage_truthful": 0.022369021446053017,
+     "attacker_outage_truthful": 0.004065209275314174,
+     "victim_newly_failed": 0.02103642095656863,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -2.151775201281414,
+     "attacker_thr_change_pct": -0.5149110750135466,
+     "sum_thr_change_pct": -0.8374528390623248
+    },
+    "fixed|oma_adapt|1C": {
+     "outage": [
+      0.013875637781557204,
+      0.043405442402621675
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.944497448873771,
+      0.9565945575973783
+     ],
+     "sum_throughput": 4.901092006471149,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.43368108848052433,
+     "role_swap": 0.0,
+     "decision_changed": 0.9725494669598042,
+     "attacker": "near",
+     "victim": "far",
+     "victim_outage": 0.043405442402621675,
+     "attacker_outage": 0.013875637781557204,
+     "victim_outage_truthful": 0.022369021446053017,
+     "attacker_outage_truthful": 0.004065209275314174,
+     "victim_newly_failed": 0.02103642095656863,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": -2.151775201281414,
+     "attacker_thr_change_pct": -0.9850472739389438,
+     "sum_thr_change_pct": -1.2149493640458697
+    },
+    "fixed|oma_adapt|2A": {
+     "outage": [
+      0.002182975899116424,
+      0.11799995851827272
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9912680964035343,
+      0.8820000414817273
+     ],
+     "sum_throughput": 4.873268137885262,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.002260754137802298,
+     "role_swap": 0.0,
+     "decision_changed": 0.9955977516903803,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.002182975899116424,
+     "attacker_outage": 0.11799995851827272,
+     "victim_outage_truthful": 0.004065209275314174,
+     "attacker_outage_truthful": 0.022369021446053017,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.18899162813943438,
+     "attacker_thr_change_pct": -9.781905357957378,
+     "sum_thr_change_pct": -1.775759539312094
+    },
+    "fixed|oma_adapt|2B": {
+     "outage": [
+      0.0016074169328410548,
+      0.2636060065541129
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.993570332268636,
+      0.7363939934458871
+     ],
+     "sum_throughput": 4.729964325714523,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0016074169328410834,
+     "role_swap": 0.0,
+     "decision_changed": 0.9930932924046957,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0016074169328410548,
+     "attacker_outage": 0.2636060065541129,
+     "victim_outage_truthful": 0.004065209275314174,
+     "attacker_outage_truthful": 0.022369021446053017,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.24678245657878684,
+     "attacker_thr_change_pct": -24.67566908169002,
+     "sum_thr_change_pct": -4.664151416657081
+    },
+    "fixed|oma_adapt|2C": {
+     "outage": [
+      0.0011874144439374401,
+      0.3437383332641971
+     ],
+     "sic_fail": [
+      0.0,
+      0.0
+     ],
+     "rate_nominal": [
+      4.0,
+      1.0
+     ],
+     "throughput": [
+      3.9952503422242502,
+      0.6562616667358029
+     ],
+     "sum_throughput": 4.6515120089600535,
+     "share_mean_noma": [
+      null,
+      null
+     ],
+     "noma_fraction": 0.0,
+     "fallback": 0.0011874144439374455,
+     "role_swap": 0.0,
+     "decision_changed": 0.9988125855560626,
+     "attacker": "far",
+     "victim": "near",
+     "victim_outage": 0.0011874144439374401,
+     "attacker_outage": 0.3437383332641971,
+     "victim_outage_truthful": 0.004065209275314174,
+     "attacker_outage_truthful": 0.022369021446053017,
+     "victim_newly_failed": 0.0,
+     "victim_sic_fail": 0.0,
+     "victim_thr_change_pct": 0.2889541421966735,
+     "attacker_thr_change_pct": -32.87225127557786,
+     "sum_thr_change_pct": -6.2454145459485915
+    }
+   }
+  }
+ },
+ "claims": [
+  "[low] rates from reports: victim outage is exactly 0 in all six cases",
+  "[low] fixed shares + fixed targets: A/B cases leave every decision unchanged",
+  "[low] fixed-split OMA: victim throughput unchanged in all cases",
+  "[high] rates from reports: victim outage is exactly 0 in all six cases",
+  "[high] fixed shares + fixed targets: A/B cases leave every decision unchanged",
+  "[high] fixed-split OMA: victim throughput unchanged in all cases"
+ ]
+}

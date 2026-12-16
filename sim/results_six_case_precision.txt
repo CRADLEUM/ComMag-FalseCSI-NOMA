@@ -1,0 +1,32 @@
+Six-case study, 'low' point, N = 10000000, seed = 3; near-stronger fraction 96.44%, OMA near fraction 0.515.
+
+Fixed target rates: outage %, near / far, and QoS-aware OMA-fallback %
+case   fixed            ftpa             qos              oma              oma_adapt         qos_fb%
+T     0.0084/  0.2089   0.1088/  0.1459   0.0021/  0.1455   0.0142/  0.3402   0.0021/  0.1811    0.147
+1A    0.0084/  0.2089   0.0038/  0.1498   0.0050/  0.1753   0.0142/  0.3402   0.0040/  0.2684    0.181
+1B    0.0084/  0.2089   0.0021/  0.3721   0.0073/  0.3402   0.0142/  0.3402   0.0053/  0.3402    2.820
+1C   100.0000/100.0000  100.0000/100.0000   0.0095/  0.3402   0.0142/  0.3402   0.0099/  0.3402    3.825
+2A    0.0084/  0.2089   0.0038/  0.1498   0.0017/  0.2095   0.0142/  0.3402   0.0011/  0.8984    0.002
+2B    0.0084/  0.2089   0.0021/  0.3721   0.0017/  0.2135   0.0142/  0.3402   0.0009/  2.2022    0.002
+2C   100.0000/100.0000  100.0000/100.0000   0.0006/  5.2714   0.0142/  0.3402   0.0007/  2.6678    0.001
+
+Rates from reports: throughput change vs. truthful (%), attacker / victim / sum; victim share (FTPA)
+fixed  1A  att    -3.6  vic    +0.0  sum   -2.6  vicShare 0.750  swap   0.0  changed   0.0  vicOut 0.000  attOut 0.00
+fixed  1B  att   -17.1  vic    +0.0  sum  -12.3  vicShare 0.750  swap   0.0  changed   0.0  vicOut 0.000  attOut 0.00
+fixed  1C  att   -62.4  vic  +112.2  sum  -13.8  vicShare 0.250  swap 100.0  changed 100.0  vicOut 0.000  attOut 0.00
+fixed  2A  att  -100.0  vic    +0.0  sum  -27.8  vicShare 0.250  swap   0.0  changed   0.0  vicOut 0.000  attOut 100.00
+fixed  2B  att   -99.6  vic    +0.0  sum  -27.7  vicShare 0.250  swap   0.0  changed   0.0  vicOut 0.000  attOut 99.56
+fixed  2C  att  -100.0  vic   -60.3  sum  -71.3  vicShare 0.750  swap 100.0  changed 100.0  vicOut 0.000  attOut 100.00
+ftpa   1A  att   +27.4  vic   -34.7  sum   +1.1  vicShare 0.728  swap   0.0  changed  98.4  vicOut 0.000  attOut 0.00
+ftpa   1B  att   +34.7  vic   -60.6  sum   -5.7  vicShare 0.550  swap   0.0  changed  98.6  vicOut 0.000  attOut 0.00
+ftpa   1C  att   -67.1  vic   +71.9  sum   -8.2  vicShare 0.398  swap 100.0  changed 100.0  vicOut 0.000  attOut 0.00
+ftpa   2A  att  -100.0  vic   +32.0  sum  -24.0  vicShare 0.272  swap   0.0  changed  98.4  vicOut 0.000  attOut 100.00
+ftpa   2B  att   -99.8  vic   +62.2  sum   -6.6  vicShare 0.450  swap   0.0  changed  98.6  vicOut 0.000  attOut 99.56
+ftpa   2C  att  -100.0  vic   -65.7  sum  -80.3  vicShare 0.602  swap 100.0  changed 100.0  vicOut 0.000  attOut 100.00
+qos    1A  att    -1.8  vic    -3.3  sum   -2.2  vicShare 0.737  swap   0.0  changed  99.4  vicOut 0.000  attOut 0.00
+qos    1B  att   -10.1  vic   -15.3  sum  -11.5  vicShare 0.682  swap   0.0  changed  99.2  vicOut 0.000  attOut 0.00
+qos    1C  att   -13.6  vic   -20.0  sum  -15.4  vicShare 0.032  swap  96.2  changed  99.9  vicOut 0.000  attOut 0.00
+qos    2A  att  -100.0  vic    +0.8  sum  -27.2  vicShare 0.255  swap   0.0  changed  59.2  vicOut 0.000  attOut 100.00
+qos    2B  att   -99.6  vic    +0.8  sum  -27.0  vicShare 0.256  swap   0.0  changed  65.8  vicOut 0.000  attOut 99.56
+qos    2C  att  -100.0  vic    +1.1  sum  -27.0  vicShare 0.971  swap  99.9  changed 100.0  vicOut 0.000  attOut 100.00
+truthful FTPA sum throughput 6.729 bit/s/Hz
